@@ -18,7 +18,7 @@ Experience task and challenge management without the headache. iTasks streamline
 
 ## Getting Started
 
-1. Visit [iTasks](https://itasks.vercel.app) in your web browser.
+1. Clone repo.
 
 2. Start managing your tasks and challenges effortlessly!
 
