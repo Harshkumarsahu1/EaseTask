@@ -22,7 +22,7 @@ Experience task and challenge management without the headache. iTasks streamline
 
 2. Start managing your tasks and challenges effortlessly!
 
-That's it! No need to clone the repository or open index.html manually. Dive into iTasks and boost your productivity today! 🚀 #iTasks #ProductivityRevolution
+That's it! No need to clone the repository or open index.html manually. Dive into iTasks and boost your productivity today! 🚀 #EaseTasks #ProductivityRevolution
 
 
 ## How to Contribute
